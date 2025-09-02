@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sales Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f9fafc;
+      color: #333;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 30px;
+    }
+
+    .chart-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+      gap: 30px;
+      justify-items: center;
+    }
+
+    .chart-box {
+      background: #fff;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 600px;
+    }
+
+    canvas {
+      max-width: 100%;
+      height: auto !important;
+    }
+  </style>
+</head>
+<body>
+  <h2>📊 Sales Dashboard (Chart.js)</h2>
+
+  <div class="chart-container">
+    <div class="chart-box">
+      <h3>Sales by Category</h3>
+      <canvas id="salesByCategory"></canvas>
+    </div>
+    <div class="chart-box">
+      <h3>Profit Trend</h3>
+      <canvas id="profitTrend"></canvas>
+    </div>
+    <div class="chart-box">
+      <h3>Payment Method Distribution</h3>
+      <canvas id="paymentMethodChart"></canvas>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
